@@ -1,0 +1,369 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    background:linear-gradient(
+    135deg,
+    #020617,
+    #0f172a,
+    #1e1b4b
+    );
+    color:white;
+    position:relative;
+}
+
+/* Background Blur */
+
+.blur{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(180px);
+    z-index:-1;
+}
+
+.blur1{
+    width:400px;
+    height:400px;
+    background:#4f46e5;
+    top:-100px;
+    left:-100px;
+    opacity:.5;
+}
+
+.blur2{
+    width:350px;
+    height:350px;
+    background:#06b6d4;
+    right:-100px;
+    bottom:-100px;
+    opacity:.4;
+}
+
+
+/* Navbar */
+
+.navbar{
+    padding:25px 0;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:700;
+    color:white !important;
+    text-decoration:none;
+}
+
+.logo span{
+    color:#38bdf8;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:30px;
+    position:relative;
+    transition:.4s;
+}
+
+.nav-link::after{
+    content:'';
+    position:absolute;
+    width:0;
+    height:2px;
+    left:0;
+    bottom:-5px;
+    background:#38bdf8;
+    transition:.4s;
+}
+
+.nav-link:hover::after{
+    width:100%;
+}
+
+.nav-link:hover{
+    color:#38bdf8 !important;
+}
+
+
+/* Result Section */
+
+.result-section{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+}
+
+
+/* Card */
+
+.result-card{
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    backdrop-filter:blur(20px);
+
+    padding:60px;
+
+    border-radius:35px;
+
+    text-align:center;
+
+    transition:.5s;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.3);
+
+}
+
+.result-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+/* Icon */
+
+.icon-box{
+
+    width:120px;
+    height:120px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(56,189,248,.15);
+
+    margin-bottom:30px;
+
+    animation:float 3s ease infinite;
+
+}
+
+.icon-box i{
+
+    font-size:50px;
+
+    color:#38bdf8;
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+
+/* Heading */
+
+.result-card h1{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.result-card p{
+
+    color:#94a3b8;
+
+    margin-bottom:40px;
+
+}
+
+
+/* Prediction Box */
+
+.prediction-box{
+
+    padding:30px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.06);
+
+    font-size:1.4rem;
+
+    font-weight:600;
+
+    color:#67e8f9;
+
+    margin-bottom:40px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.5s;
+
+}
+
+.prediction-box:hover{
+
+    box-shadow:
+
+    0 0 35px rgba(56,189,248,.25);
+
+}
+
+
+/* Buttons */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+/* Predict Again */
+
+.predict-again{
+
+    text-decoration:none;
+
+    padding:16px 35px;
+
+    border-radius:50px;
+
+    color:white;
+
+    background:linear-gradient(
+    90deg,
+    #06b6d4,
+    #2563eb,
+    #7c3aed
+    );
+
+    background-size:200%;
+
+    transition:.5s;
+
+    box-shadow:
+    0 15px 40px rgba(37,99,235,.3);
+
+}
+
+.predict-again:hover{
+
+    background-position:right;
+
+    color:white;
+
+    transform:translateY(-8px);
+
+}
+
+
+/* Home Button */
+
+.home-btn{
+
+    text-decoration:none;
+
+    padding:16px 35px;
+
+    border-radius:50px;
+
+    color:#cbd5e1;
+
+    border:1px solid rgba(255,255,255,.1);
+
+    background:rgba(255,255,255,.06);
+
+    transition:.5s;
+
+}
+
+.home-btn:hover{
+
+    color:#38bdf8;
+
+    transform:translateY(-8px);
+
+}
+
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.result-card{
+
+    padding:40px;
+
+}
+
+.result-card h1{
+
+    font-size:2.3rem;
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+.result-card{
+
+    padding:30px;
+
+}
+
+.result-card h1{
+
+    font-size:2rem;
+
+}
+
+.prediction-box{
+
+    font-size:1.1rem;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+}
+
+.predict-again,
+.home-btn{
+
+    width:100%;
+
+}
+
+}
